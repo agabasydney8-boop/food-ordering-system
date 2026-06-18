@@ -1,0 +1,32 @@
+<table>
+    <tr>
+        <th>ID</th>
+        <th>Customer</th>
+        <th>Rice</th>
+        <th>Chicken</th>
+        <th>Soda</th>
+        <th>Total</th>
+        <th>Status</th>
+    </tr>
+
+    {% for order in orders %}
+    <tr>
+        <td>{{ order[0] }}</td>
+        <td>{{ order[1] }}</td>
+        <td>{{ order[2] }}</td>
+        <td>{{ order[3] }}</td>
+        <td>{{ order[4] }}</td>
+        <td>{{ order[5] }}</td>
+        <td>
+            {% if order[6] == 'Pending' %}
+                🟡 Pending
+            {% else %}
+                🟢 Done
+            {% endif %}
+            
+            <a href="/done/{{ order[0] }}">Mark Done</a>
+
+        </td>
+    </tr>
+    {% endfor %}
+</table>

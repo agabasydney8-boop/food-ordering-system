@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Food Ordering System</title>
+
+    <!-- Connect CSS file -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+    <!-- Makes it look good on all screens (optional but recommended) -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Food Ordering System</h1>
+
+    <form method="POST">
+
+        <label>Customer Name:</label><br>
+        <input type="text" name="customer" required><br><br>
+
+        <label>Rice and Beans (UGX 8,000):</label><br>
+        <input type="number" name="rice" min="0" value="0"><br><br>
+
+        <label>Chicken and Chips (UGX 15,000):</label><br>
+        <input type="number" name="chicken" min="0" value="0"><br><br>
+
+        <label>Soda (UGX 2,000):</label><br>
+        <input type="number" name="soda" min="0" value="0"><br><br>
+
+        <button type="submit">Place Order</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>

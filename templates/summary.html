@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Order Summary</title>
+
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Order Receipt</h1>
+
+    <div style="text-align: left; font-size: 16px;">
+
+        <p><strong>Customer:</strong> {{ customer }}</p>
+
+        <hr>
+
+        <p>🍚 Rice and Beans:</p>
+        <p>{{ rice_qty }} × 8,000 UGX = <strong>{{ rice_total }} UGX</strong></p>
+
+        <p>🍗 Chicken and Chips:</p>
+        <p>{{ chicken_qty }} × 15,000 UGX = <strong>{{ chicken_total }} UGX</strong></p>
+
+        <p>🥤 Soda:</p>
+        <p>{{ soda_qty }} × 2,000 UGX = <strong>{{ soda_total }} UGX</strong></p>
+
+        <hr>
+
+        <h2 style="text-align:center; color: #27ae60;">
+            Total: {{ grand_total }} UGX
+        </h2>
+
+    </div>
+
+    <a href="/">← Place Another Order</a>
+
+</div>
+
+</body>
+</html>
